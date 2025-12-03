@@ -1,0 +1,261 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.overall-container{
+    padding: 50px;
+    background-image: linear-gradient(#b083d6, #c0cded, #c0cded);
+    height: 100vh;
+    width: 100%;
+}
+
+.main{
+    background-color: white;
+    color: black;
+    border-radius: 20px;
+    height: 610px;
+    padding: 20px;
+    width: 100%;
+}
+
+nav{
+    max-width: 1000px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    justify-items: center;
+    align-items: center;
+}
+
+.nav-links{
+    margin-left: -50px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    margin-right: 20px;
+}
+
+.nav-btn a{
+    margin-right: 20px;
+    text-decoration: none;
+    color: black;
+}
+
+.nav-btn button{
+    height: 30px;
+    background-color: blue;
+    color: white;
+    width: 80px;
+    border-radius: 10px;
+    text-align: center;
+    border: none;
+}
+
+section{
+    max-width: 1000px;
+    padding: 20px;
+    display: flex;
+}
+
+.write-up{
+    padding-top: 80px;
+    padding-left: 80px;
+    padding-right: 80px;
+    padding-bottom: 10px;
+}
+
+#advert{
+    color: grey;
+    font-size: small;
+}
+
+.write-up h1{
+    font-size: 50px;
+}
+
+.btn{
+    display: flex;
+    margin-right: 20px;
+    gap: 20px;
+}
+
+#Try{
+    background-color: blue;
+    color: white;
+    border: none;
+}
+
+.btn button{
+    border-radius: 10px;
+    height: 35px;
+    width: 150px;
+    cursor: pointer;
+}
+
+footer{
+    /* padding: 20px; */
+    justify-items: center;
+    align-items: center;
+}
+
+#best{
+    margin-left: 80px;
+}
+
+#logo{
+    color: gray;
+    display: flex;
+    justify-items: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.image{
+    margin-left: 300px;
+    margin-bottom: -30px;
+    /* display: flex; */
+    flex-direction: row;
+    align-items: end;
+    height: 400px;
+    padding-top: 50px;
+}
+
+/* media query for smaller screen */
+
+@media (max-width: 600px) 
+{
+    .overall-container{
+    padding: 20px;
+    background-image: linear-gradient(#b083d6, #c0cded, #c0cded);
+    height: 105G0px;
+    width: 100%;
+}
+
+.main{
+    background-color: white;
+    color: black;
+    border-radius: 20px;
+    height: 1000px;
+    padding: 20px;
+    width: 100%;
+}
+
+nav{
+    max-width: 1fr;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    justify-items: center;
+    align-items: center;
+}
+
+.nav-links{
+    margin-left: -30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    margin-right: 20px;
+}
+
+.nav-btn a{
+    margin-right: 10px;
+    text-decoration: none;
+    color: black;
+}
+
+.nav-btn button{
+    height: 20px;
+    background-color: blue;
+    color: white;
+    width: 60px;
+    border-radius: 5px;
+    text-align: center;
+    border: none;
+}
+
+.logo h2{
+    font-size: 20px;
+}
+
+section{
+    max-width: 1fr;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.write-up{
+    padding-top: 40px;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-bottom: 5px;
+}
+
+#advert{
+    color: grey;
+    font-size: small;
+}
+
+.write-up h1{
+    font-size: 50px;
+}
+
+.btn{
+    display: flex;
+    margin-right: 20px;
+    gap: 20px;
+}
+
+#Try{
+    background-color: blue;
+    color: white;
+    border: none;
+}
+
+.btn button{
+    border-radius: 10px;
+    height: 35px;
+    width: 150px;
+    cursor: pointer;
+}
+
+.image{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-items: center;
+    height: 300px;
+    padding: 50px;
+    margin-left: -50px;
+}
+
+footer{
+    margin-top: 130px;
+    /* padding: 20px; */
+    justify-items: center;
+    align-items: center;
+}
+
+#best{
+    margin-left: 80px;
+}
+
+#logo{
+    color: gray;
+    display: flex;
+    justify-items: center;
+    align-items: center;
+    gap: 20px;
+}
+
+}
